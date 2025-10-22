@@ -52,7 +52,7 @@ const Navbar = () => {
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 shadow ${
         scrolled ? 'bg-white/95 backdrop-blur-sm shadow-lg' : 'bg-transparent'
       }`}
     >
@@ -77,7 +77,7 @@ const Navbar = () => {
                 className={`transition-colors duration-200 ${
                   activeSection === item.id
                     ? 'text-blue-600 font-semibold'
-                    : 'text-gray-700 hover:text-blue-600'
+                    : 'text-black hover:text-blue-600'
                 }`}
               >
                 {item.label}

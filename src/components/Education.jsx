@@ -18,24 +18,11 @@ const Education = () => {
       institution: 'Calicut University',
       period: '2018 - 2021',
       description: 'Completed bachelor\'s degree focusing on commerce and business fundamentals.'
-    },
-    {
-      degree: 'Plus Two',
-      institution: 'Vazhakkad',
-      period: '2016 - 2018',
-      description: 'Higher secondary education with focus on commerce subjects.'
-    },
-    {
-      degree: 'SSLC',
-      institution: 'PMSAPTHSS Kakkove',
-      period: '2015 - 2016',
-      description: 'Secondary school leaving certificate with excellent academic performance.'
-    },
-    
+    } 
   ];
 
   return (
-    <section id="education" className="py-10 bg-white">
+    <section id="education" className="py-10 sm:py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -44,10 +31,9 @@ const Education = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-10"
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-2">
-            <span className="text-black">Education</span>
+          <h2 className="text-[25px] font-bold text-gray-900 mb-2">
+            <span className="text-black">My <span className='text-blue-600'>Education</span></span>
           </h2>
-          <div className="w-24 h-1 bg-blue-600 mx-auto mt-4"></div>
           <p className="text-md md:text-md text-black max-w-2xl mx-auto mt-5">
             My educational journey and academic achievements
           </p>
@@ -73,18 +59,18 @@ const Education = () => {
               {/* Content card */}
               <motion.div
                 whileHover={{ scale: 1.02 }}
-                className={`w-full md:w-5/12 bg-blue-50 p-3 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 ${
+                className={`w-full md:w-5/12 shadow-lg cursor-pointer p-5 rounded-xl  hover:shadow-lg transition-all duration-300 ${
                   index % 2 === 0 ? 'md:mr-auto md:text-right' : 'md:ml-auto md:text-left'
                 }`}
               >
                 <div className="flex items-center mb-3 justify-start md:justify-start">
                   <GraduationCap className="text-blue-600 mr-2" size={24} />
-                  <span className="text-blue-600 text-md md:text-md font-semibold">{edu.period}</span>
+                  <span className="text-blue-600 text-[12px] md:text-md font-semibold">{edu.period}</span>
                 </div>
                 
                 <h3 className="text-md md:text-md font-bold text-gray-900 mb-2">{edu.degree}</h3>
-                <h4 className="text-md md:text-md text-blue-600 font-semibold mb-3">{edu.institution}</h4>
-                <p className="text-md md:text-md text-black">{edu.description}</p>
+                <h4 className="text-md md:text-md text-black  mb-3">{edu.institution}</h4>
+                <p className="text-[13px] text-gray-600">{edu.description}</p>
               </motion.div>
             </motion.div>
           ))}

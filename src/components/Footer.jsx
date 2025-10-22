@@ -6,17 +6,17 @@ const Footer = () => {
   const socialLinks = [
     {
       icon: Github,
-      href: 'https://github.com/mrithul',
+      href: 'https://github.com/mrithul48',
       label: 'GitHub'
     },
     {
       icon: Linkedin,
-      href: 'https://linkedin.com/in/mrithul',
+      href: 'https://www.linkedin.com/in/mrithul-m-3693b6344/',
       label: 'LinkedIn'
     },
     {
       icon: Mail,
-      href: 'mailto:mrithul@example.com',
+      href: 'mrithulmridhu05@gmail.com',
       label: 'Email'
     }
   ];

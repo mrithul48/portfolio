@@ -43,8 +43,7 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.6 }}
             className="text-md md:text-md text-black max-w-2xl mx-auto leading-relaxed"
           >
-            Passionate developer from Malappuram specializing in scalable backend systems with <b> Java Spring Boot </b>  
-            and modern frontend applications with <b> React.js</b>
+            Passionate software developer specializing in building scalable backend systems with <b>Java Spring Boot</b>  and modern, high-performance frontend applications using <b>React.js</b>.
           </motion.p>
           
           <motion.div
@@ -63,14 +62,16 @@ const Hero = () => {
               Get In Touch
             </motion.button>
             
-            <motion.button
+            <motion.a
+            href='/MRITHUL_M_RESUME.pdf'
+            download="MRITHUL_M_RESUME.pdf"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="border border-blue-600 text-blue-600 w-[250px] hover:bg-blue-600 hover:text-white px-8 py-3 rounded-lg font-semibold transition-colors duration-200 flex justify-center items-center gap-2"
             >
               <Download size={20} />
               Download Resume
-            </motion.button>
+            </motion.a>
           </motion.div>
         </motion.div>
         
